@@ -1,0 +1,28 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Build output
+/target/
+crates/*/target/
+/cloudflare/.wrangler/
+/cloudflare/assets/chat.html
+/cloudflare/assets/chat.js
+/cloudflare/assets/ipfs-core.wasm
+/cloudflare/assets/aggregator.html
+/cloudflare/assets/artifacts.json
+/cloudflare/assets/nix/
+/cloudflare/assets/files/*
+!/cloudflare/assets/files/.gitkeep
+
+# Local publish scratch (latest.json is kept)
+/publish/*.tar.gz
+/publish/*.crate
+/publish/work/
+/publish/bootstrap/
+/publish/bootstrap-packages/
+/publish/iso/
+/publish/*.tar.zst
+/publish/*.age
+/publish/*.iso
+/publish/*.iso.age

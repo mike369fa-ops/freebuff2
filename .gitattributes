@@ -1,0 +1,2 @@
+# Generated after each publish; keep it in git but out of source archives.
+publish/latest.json export-ignore

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>freebuff2 — Kant room chat (Rust/WASM core)</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem 3rem; background: #0b0f0c; color: #d6ead6; }
+  h1 { font-size: 1.5rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.1rem; margin: 0; }
+  a { color: #7fdcff; }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  code { color: #c8ffd0; }
+  .card { border: 1px solid #22382a; background: #111812; padding: 14px 16px; border-radius: 10px; margin: 1rem 0; }
+  .muted { color: #8aa08a; font-size: 13px; }
+  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; }
+  label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #b9d1b9; }
+  input, button { font: inherit; padding: 8px 10px; border-radius: 7px; border: 1px solid #2d4a36; background: #0d130e; color: #e6f5e6; }
+  button { cursor: pointer; background: #1d5d39; border-color: #46b377; color: #f0fff0; }
+  button:disabled { opacity: .5; cursor: default; }
+  .section-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  #status { margin-top: 10px; min-height: 1.3em; font-size: 13px; }
+  #status.ok { color: #8ff0ad; }
+  #status.err { color: #ff9c9c; }
+  #chat { background: #0d130e; border: 1px solid #22382a; border-radius: 8px; padding: 8px 12px; height: 46vh; min-height: 240px; overflow-y: auto; }
+  .msg { padding: 5px 0; border-bottom: 1px solid #1a2a20; }
+  .msg:last-child { border-bottom: 0; }
+  .msg .who { color: #9cf7bd; font-weight: 600; }
+  .msg .meta { color: #7b937f; font-size: 12px; margin-left: 6px; }
+  .msg .text { white-space: pre-wrap; overflow-wrap: anywhere; }
+  #chat-form { display: flex; gap: 8px; margin-top: 10px; }
+  #say { flex: 1 1 auto; }
+</style>
+</head>
+<body>
+<h1>Kant room chat</h1>
+<p class="muted">Rust core compiled to WebAssembly. Protocol parsing, room derivation and line encoding all run in <code>ipfs-core.wasm</code>.</p>
+
+<section class="card">
+  <form id="connect-form">
+    <div class="row">
+      <label>Relay URL
+        <input id="relay" placeholder="https://relay.example.com or /relay" autocomplete="off">
+      </label>
+      <label>Invite link or <code>kzinvite</code> code (optional)
+        <input id="invite" placeholder="paste a room invite" autocomplete="off">
+      </label>
+      <label>Room ID or shared secret
+        <input id="room" placeholder="64-hex room id, or a secret to hash" autocomplete="off">
+      </label>
+      <label>Your name
+        <input id="name" maxlength="64" placeholder="guest" autocomplete="nickname">
+      </label>
+    </div>
+    <div style="margin-top:10px">
+      <button type="submit" id="connect">Connect</button>
+      <span class="muted">Relay endpoints: <code>/health</code>, <code>/room/&lt;room&gt;</code> (GET/POST), <code>/room/&lt;room&gt;?wait=20</code>.</span>
+    </div>
+  </form>
+  <div id="status" class="muted">Loading Rust/WASM core…</div>
+</section>
+
+<section class="card">
+  <div class="section-head">
+    <h2>Chat</h2>
+    <span id="chat-count" class="muted"></span>
+  </div>
+  <div id="chat"><p class="muted">Not connected yet.</p></div>
+  <form id="chat-form">
+    <input id="say" placeholder="Say something to the room" maxlength="4000" autocomplete="off" disabled>
+    <button type="submit" id="send" disabled>Send</button>
+  </form>
+</section>
+
+<p class="muted">Core: <code>crates/ipfs-core</code> → native server / CLI / zos plugin + <code>/ipfs-core.wasm</code> client. <a href="/">Gateway</a></p>
+
+<script>
+  window.CHAT_DEFAULT_RELAY = "__DEFAULT_RELAY__";
+  window.CHAT_CORE_WASM = "/ipfs-core.wasm";
+</script>
+<script src="/chat.js"></script>
+</body>
+</html>

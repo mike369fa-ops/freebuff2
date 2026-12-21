@@ -1,0 +1,31 @@
+[package]
+name = "freebuff2"
+version = "0.1.0"
+edition = "2021"
+description = "Source fragments from the Kant pastebin ecosystem: berth allocator, Theseus overlay root, and the door browser client"
+repository = "https://github.com/jmikedupont2/freebuff2"
+readme = "README.md"
+publish = ["nora"]
+include = [
+    "src/**",
+    "crates/**",
+    "deploy/**",
+    "tools/**",
+    "assets/**",
+    "docs/**",
+    "README.md",
+    "Cargo.toml",
+]
+
+[lib]
+path = "src/berths.rs"
+
+[[bin]]
+name = "ipfs-public"
+path = "src/bin/ipfs-public.rs"
+
+[dependencies]
+libc = "0.2"
+once_cell = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

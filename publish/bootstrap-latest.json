@@ -1,0 +1,123 @@
+{
+  "name": "freebuff2-bootstrap",
+  "version": "0.1.0",
+  "created_at": "2026-12-21T16:11:36Z",
+  "encrypted": true,
+  "encryption": {
+    "scheme": "age",
+    "recipient": "age1qauw7gyzue9psh4rkyedg567e9qywtd6l7hmpgcqs3mml4mmyalq4292rj",
+    "private_key_hint": "use the age key at SOPS_AGE_KEY_FILE (~/.config/sops/age/keys.txt on the publisher)"
+  },
+  "plaintext": {
+    "name": "freebuff2-bootstrap-0.1.0.tar.zst",
+    "bytes": 213388534,
+    "sha256": "572a2a40da21136dca967e3302ec4c6d76a7338681bd53d7c8dd0313fa9266ad"
+  },
+  "ciphertext": {
+    "name": "freebuff2-bootstrap-0.1.0.tar.zst.age",
+    "bytes": 213440830,
+    "sha256": "de3405768032a8b1e3ce02770706d29da5148fbc25e6dda66c1a1a00e0f423f4"
+  },
+  "chunk_bytes_setting": "20M",
+  "chunks": [
+    {
+      "index": 0,
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst.age.part-000",
+      "cid": "bafkreidiryeexblee7cnbkegimxtrs3bn5j6nyh5duizwuubq3byzemmaq",
+      "bytes": 20971520,
+      "sha256": "688e084b856427c4d0a886432f38cb616f53e6e0fd1d119b528186c38c918c04",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreidiryeexblee7cnbkegimxtrs3bn5j6nyh5duizwuubq3byzemmaq"
+    },
+    {
+      "index": 1,
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst.age.part-001",
+      "cid": "bafkreihkzt57ky67sn4ptlosojycbntmxyujr6my7hmlmt7zrmzkd72pea",
+      "bytes": 20971520,
+      "sha256": "eaccfbf563df9378f9add2727020b66cbe2898f998f9d8b64ff98b32a1ff4f20",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreihkzt57ky67sn4ptlosojycbntmxyujr6my7hmlmt7zrmzkd72pea"
+    },
+    {
+      "index": 2,
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst.age.part-002",
+      "cid": "bafkreiezmdhnw6diotbmxpk6wf4a5ru3d7m6itafj5twye57mjtejph45q",
+      "bytes": 20971520,
+      "sha256": "9960cedb786874c2cbbd5eb1780ec69b1fd9e44c054f676c13bf626644bcfcec",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreiezmdhnw6diotbmxpk6wf4a5ru3d7m6itafj5twye57mjtejph45q"
+    },
+    {
+      "index": 3,
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst.age.part-003",
+      "cid": "bafkreieoi66oevonqs3uvt5b22vdtfphnslotayxohibhz33e3nwwp3epq",
+      "bytes": 20971520,
+      "sha256": "8e47bce255cd84b74acfa1d6aa3995e76c96e9831771d013e77b26db6b3f647c",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreieoi66oevonqs3uvt5b22vdtfphnslotayxohibhz33e3nwwp3epq"
+    },
+    {
+      "index": 4,
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst.age.part-004",
+      "cid": "bafkreiaj757kqfclhfwbadftban2h6o6gwi2qh3bcznufjhazxd475izci",
+      "bytes": 20971520,
+      "sha256": "09ff7ea8144b396c100cb3081ba3f9de3591a81f61165b42a4e0cdc7cff51912",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreiaj757kqfclhfwbadftban2h6o6gwi2qh3bcznufjhazxd475izci"
+    },
+    {
+      "index": 5,
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst.age.part-005",
+      "cid": "bafkreihj6vj7v4sqn53m55p3ovtjptarkty27adehjbnxoyb6vxw5onoeq",
+      "bytes": 20971520,
+      "sha256": "e9f553faf2506f76cef5fb756697cc1154f1af80643a42dbbb01f56f6eb9ae24",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreihj6vj7v4sqn53m55p3ovtjptarkty27adehjbnxoyb6vxw5onoeq"
+    },
+    {
+      "index": 6,
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst.age.part-006",
+      "cid": "bafkreiblvl2u22i4y3nktrmjd4upmr72vtencnnpn6vvpfbqao7dzjx5iy",
+      "bytes": 20971520,
+      "sha256": "2baaf54d691cc6daa9c5891f28f647faacc8d135af6fab57943003be3ca6fd46",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreiblvl2u22i4y3nktrmjd4upmr72vtencnnpn6vvpfbqao7dzjx5iy"
+    },
+    {
+      "index": 7,
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst.age.part-007",
+      "cid": "bafkreianom53xidzukrvvontvogvsoqldhqglouljvzdogmvqc2o7bmwba",
+      "bytes": 20971520,
+      "sha256": "0d733bbba079a2a35ab9b3ab8d593a0b19e065ba8b4d7237199580b4ef859608",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreianom53xidzukrvvontvogvsoqldhqglouljvzdogmvqc2o7bmwba"
+    },
+    {
+      "index": 8,
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst.age.part-008",
+      "cid": "bafkreig62isgqtejjzkggoxav55r2s2glipgyjyfripru3yfqy6odfcj6y",
+      "bytes": 20971520,
+      "sha256": "ded224684c894e54633ae0af7b1d4b465a1e6c27058a1f1a6f05863ce19449f6",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreig62isgqtejjzkggoxav55r2s2glipgyjyfripru3yfqy6odfcj6y"
+    },
+    {
+      "index": 9,
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst.age.part-009",
+      "cid": "bafkreibdhtvuevozc5eaxomlpoy5z3cldjebwobirfw7j65af7o3ajkehi",
+      "bytes": 20971520,
+      "sha256": "233ceb4255d917480bb98b7bb1dcec4b1a481b3828896df4fba02fddb025443a",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreibdhtvuevozc5eaxomlpoy5z3cldjebwobirfw7j65af7o3ajkehi"
+    },
+    {
+      "index": 10,
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst.age.part-010",
+      "cid": "bafkreig3cpw3ji5pw4lbae22rhcdk4stgkvn2mr2da2gf2eodg5rlr5ruy",
+      "bytes": 3725630,
+      "sha256": "db13edb4a3afb71610135a89c435725332aadd323a183462e88e19bb15c7b1a6",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreig3cpw3ji5pw4lbae22rhcdk4stgkvn2mr2da2gf2eodg5rlr5ruy"
+    }
+  ],
+  "reassemble": "cat chunks in order > bundle.age && age -d -i <keys.txt> bundle.age | zstd -dc | tar -xf - -C rootfs",
+  "contents": "Nix-built static busybox/bash + TinyCC seed + GNU make + source archives (GNU Mes, TinyCC, coreutils, bash, make, musl, binutils, glibc, gcc and userland); see /src/BOOTSTRAP-SOURCES.txt in the archive",
+  "github": "https://github.com/jmikedupont2/freebuff2",
+  "manifest": {
+    "name": "freebuff2-bootstrap-0.1.0.manifest.json",
+    "cid": "bafkreihr5mkxpcmh3piub4g345wdkijve47dctlh6a7a43tpgqs4rznv24",
+    "bytes": 5614,
+    "sha256": "f1eb15778987dbd140f0dbe76c352135273e314d67f03e0e6e6f3425c8e5b5d7",
+    "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreihr5mkxpcmh3piub4g345wdkijve47dctlh6a7a43tpgqs4rznv24"
+  },
+  "nix_output": "/nix/store/4608hyka4ncqg7f6jalv8mjbp2fslyk7-freebuff2-bootstrap-0.1.0.tar.zst"
+}

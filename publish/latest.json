@@ -1,0 +1,24 @@
+{
+  "name": "freebuff2",
+  "version": "0.1.0",
+  "published_at": "2026-12-21T15:36:02Z",
+  "github": "https://github.com/jmikedupont2/freebuff2",
+  "nora_index": "sparse+https://solana.solfunmeme.com/nora/cargo/index/",
+  "nora": "https://solana.solfunmeme.com/nora/cargo/api/v1/crates/freebuff2/0.1.0/download",
+  "files": [
+    {
+      "cid": "bafkreicmls2psfcgh2ic7kjkr7zeramnfl2ey3a2zffxxmi25j67bwhune",
+      "name": "freebuff2-0.1.0.tar.gz",
+      "bytes": 18411,
+      "type": "application/x-gzip",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreicmls2psfcgh2ic7kjkr7zeramnfl2ey3a2zffxxmi25j67bwhune"
+    },
+    {
+      "cid": "bafkreiddm3e4gdiyittjdf7jxj6qftv7ty2runf3rwfyozfczma4jsezay",
+      "name": "freebuff2-0.1.0.crate",
+      "bytes": 18696,
+      "type": "application/octet-stream",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreiddm3e4gdiyittjdf7jxj6qftv7ty2runf3rwfyozfczma4jsezay"
+    }
+  ]
+}

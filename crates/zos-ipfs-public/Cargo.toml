@@ -1,0 +1,12 @@
+[package]
+name = "zos-ipfs-public"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "ZOS FFI plugin exposing the freebuff2 Rust/WASM Kant room chat core"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+serde_json = "1"

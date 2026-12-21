@@ -1,0 +1,33 @@
+{
+  "name": "zos-ipfs-public",
+  "version": "0.1.0",
+  "description": "zos-ipfs-public — Kant room chat/witness/relay core (shared Rust/WASM crate)",
+  "type": "ffi",
+  "crate-type": "cdylib",
+  "binary": "/home/mdupont/projects/freebuff2/crates/zos-ipfs-public/target/release/libzos_ipfs_public.so",
+  "source": "/home/mdupont/projects/freebuff2/crates/zos-ipfs-public/src/lib.rs",
+  "build": "cd /home/mdupont/projects/freebuff2 && cargo build --manifest-path crates/zos-ipfs-public/Cargo.toml --release",
+  "ffi_exports": {
+    "lifecycle": [
+      "zos_plugin_name",
+      "zos_plugin_version",
+      "zos_plugin_description",
+      "zos_plugin_init",
+      "zos_plugin_destroy",
+      "zos_plugin_free_string"
+    ],
+    "operations": ["status", "about", "witness", "room", "encode", "parse", "invite", "tile"]
+  },
+  "core": {
+    "crate": "crates/ipfs-core",
+    "wasm_asset": "assets/ipfs-core.wasm",
+    "wasm_exports": ["core_witness", "core_derive_room", "core_encode_chat", "core_parse_room_line", "core_parse_invite", "core_health"]
+  },
+  "integration": {
+    "client": "/chat (WASM core loaded from /ipfs-core.wasm)",
+    "server": "ipfs-public serve/relay",
+    "native_cli": "ipfs-public witness|room|encode|parse",
+    "tile_server": "deploy/ipfs-public-tile.mount.json -> http://127.0.0.1:8788/tile/ipfs-public"
+  },
+  "documentation": "docs/DEPLOY_IPFS_GATEWAY_CF.md"
+}

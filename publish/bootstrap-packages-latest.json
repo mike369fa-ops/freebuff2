@@ -1,0 +1,713 @@
+{
+  "name": "freebuff2-bootstrap-packages",
+  "version": "0.1.0",
+  "created_at": "2026-12-21T16:30:50Z",
+  "encrypted": true,
+  "encryption": {
+    "scheme": "age",
+    "recipient": "age1qauw7gyzue9psh4rkyedg567e9qywtd6l7hmpgcqs3mml4mmyalq4292rj",
+    "private_key_hint": "use the age key at SOPS_AGE_KEY_FILE (~/.config/sops/age/keys.txt on the publisher)"
+  },
+  "chunk_bytes_setting": "20M",
+  "package_count": 24,
+  "chunk_count": 29,
+  "packages": [
+    {
+      "kind": "source",
+      "name": "mes-0.27.1.tar.gz",
+      "file": "source-mes-0.27.1.tar.gz",
+      "plaintext": {
+        "name": "source-mes-0.27.1.tar.gz",
+        "bytes": 756876,
+        "sha256": "183a40ea47ea49f8a1e3bd1b9d12e676374d64d63bc79e7bc1ae7d673dfdf25d"
+      },
+      "ciphertext": {
+        "name": "source-mes-0.27.1.tar.gz.age",
+        "bytes": 757252,
+        "sha256": "ec44dacc9ab31096a1f2878d6141c4d76c6de4307b1e499b915a9a98b9909ad2"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-mes-0.27.1.tar.gz.age.part-000",
+          "cid": "bafkreihmitnmzgvtcclkd4uhrvqudrgxnrw6imd3dzezxek2tkmltee22i",
+          "bytes": 757252,
+          "sha256": "ec44dacc9ab31096a1f2878d6141c4d76c6de4307b1e499b915a9a98b9909ad2",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreihmitnmzgvtcclkd4uhrvqudrgxnrw6imd3dzezxek2tkmltee22i"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-mes-0.27.1.tar.gz.age && age -d -i <age-private-key> source-mes-0.27.1.tar.gz.age > source-mes-0.27.1.tar.gz"
+    },
+    {
+      "kind": "source",
+      "name": "tinycc-3dc99db.tar.gz",
+      "file": "source-tinycc-3dc99db.tar.gz",
+      "plaintext": {
+        "name": "source-tinycc-3dc99db.tar.gz",
+        "bytes": 1032428,
+        "sha256": "d4e25dd3827d6421379b0deabb6e527ab808cc3a44b868b5d3057c0348916366"
+      },
+      "ciphertext": {
+        "name": "source-tinycc-3dc99db.tar.gz.age",
+        "bytes": 1032868,
+        "sha256": "528559fccec79b76e9ef8119e54a8a83f63b4b9bdb584aefcb81361a745213cc"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-tinycc-3dc99db.tar.gz.age.part-000",
+          "cid": "bafkreicsqvm7ztwhtn3ot34bdhsuvcud6y5uxg63lbfo7s4bgynhiuqtzq",
+          "bytes": 1032868,
+          "sha256": "528559fccec79b76e9ef8119e54a8a83f63b4b9bdb584aefcb81361a745213cc",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreicsqvm7ztwhtn3ot34bdhsuvcud6y5uxg63lbfo7s4bgynhiuqtzq"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-tinycc-3dc99db.tar.gz.age && age -d -i <age-private-key> source-tinycc-3dc99db.tar.gz.age > source-tinycc-3dc99db.tar.gz"
+    },
+    {
+      "kind": "source",
+      "name": "coreutils-9.12.tar.xz",
+      "file": "source-coreutils-9.12.tar.xz",
+      "plaintext": {
+        "name": "source-coreutils-9.12.tar.xz",
+        "bytes": 6704996,
+        "sha256": "a480198559733e9b3da999e90543ac6f888a2caa544d8d664c5a1f17e528e210"
+      },
+      "ciphertext": {
+        "name": "source-coreutils-9.12.tar.xz.age",
+        "bytes": 6706828,
+        "sha256": "cee88cb8629a843cbfe97b9f6949fc1e5ca12d4bdaba0fbba56041f7813f8699"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-coreutils-9.12.tar.xz.age.part-000",
+          "cid": "bafkreigo5cglqyu2qq6l72l3t5uut7a6lsqs2s62xih3xjlaih3ycp4gte",
+          "bytes": 6706828,
+          "sha256": "cee88cb8629a843cbfe97b9f6949fc1e5ca12d4bdaba0fbba56041f7813f8699",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreigo5cglqyu2qq6l72l3t5uut7a6lsqs2s62xih3xjlaih3ycp4gte"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-coreutils-9.12.tar.xz.age && age -d -i <age-private-key> source-coreutils-9.12.tar.xz.age > source-coreutils-9.12.tar.xz"
+    },
+    {
+      "kind": "source",
+      "name": "bash-5.3.tar.gz",
+      "file": "source-bash-5.3.tar.gz",
+      "plaintext": {
+        "name": "source-bash-5.3.tar.gz",
+        "bytes": 11355854,
+        "sha256": "0d5cd86965f869a26cf64f4b71be7b96f90a3ba8b3d74e27e8e9d9d5550f31ba"
+      },
+      "ciphertext": {
+        "name": "source-bash-5.3.tar.gz.age",
+        "bytes": 11358822,
+        "sha256": "b558eb155f95dffbef7e1e0bbd3c99f03c6a879638dde0ffa704bad8701b596b"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-bash-5.3.tar.gz.age.part-000",
+          "cid": "bafkreifvldvrkx4v375667q6bo6tzgpqhrvipfry3xqp7jyexlmhag2znm",
+          "bytes": 11358822,
+          "sha256": "b558eb155f95dffbef7e1e0bbd3c99f03c6a879638dde0ffa704bad8701b596b",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreifvldvrkx4v375667q6bo6tzgpqhrvipfry3xqp7jyexlmhag2znm"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-bash-5.3.tar.gz.age && age -d -i <age-private-key> source-bash-5.3.tar.gz.age > source-bash-5.3.tar.gz"
+    },
+    {
+      "kind": "source",
+      "name": "make-4.4.1.tar.gz",
+      "file": "source-make-4.4.1.tar.gz",
+      "plaintext": {
+        "name": "source-make-4.4.1.tar.gz",
+        "bytes": 2348200,
+        "sha256": "dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3"
+      },
+      "ciphertext": {
+        "name": "source-make-4.4.1.tar.gz.age",
+        "bytes": 2348960,
+        "sha256": "eec9334d8c7f437ae395d18abe40b50179064e13ca186edf83dedcdab4f63c0c"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-make-4.4.1.tar.gz.age.part-000",
+          "cid": "bafkreihozezu3dd7in5ohforrk7ebnibpede4e6kdbxn7a663tnlj5r4bq",
+          "bytes": 2348960,
+          "sha256": "eec9334d8c7f437ae395d18abe40b50179064e13ca186edf83dedcdab4f63c0c",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreihozezu3dd7in5ohforrk7ebnibpede4e6kdbxn7a663tnlj5r4bq"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-make-4.4.1.tar.gz.age && age -d -i <age-private-key> source-make-4.4.1.tar.gz.age > source-make-4.4.1.tar.gz"
+    },
+    {
+      "kind": "source",
+      "name": "musl-1.2.6.tar.gz",
+      "file": "source-musl-1.2.6.tar.gz",
+      "plaintext": {
+        "name": "source-musl-1.2.6.tar.gz",
+        "bytes": 1082499,
+        "sha256": "d585fd3b613c66151fc3249e8ed44f77020cb5e6c1e635a616d3f9f82460512a"
+      },
+      "ciphertext": {
+        "name": "source-musl-1.2.6.tar.gz.age",
+        "bytes": 1082955,
+        "sha256": "1d37bf5abfe87a6edd9e79b755bd54b247ba3a363994529573ae741ce9d1ee59"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-musl-1.2.6.tar.gz.age.part-000",
+          "cid": "bafkreia5g67vvp7ipjxn3htzw5k32vfsi65dunrzsrjjk45ooqootupole",
+          "bytes": 1082955,
+          "sha256": "1d37bf5abfe87a6edd9e79b755bd54b247ba3a363994529573ae741ce9d1ee59",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreia5g67vvp7ipjxn3htzw5k32vfsi65dunrzsrjjk45ooqootupole"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-musl-1.2.6.tar.gz.age && age -d -i <age-private-key> source-musl-1.2.6.tar.gz.age > source-musl-1.2.6.tar.gz"
+    },
+    {
+      "kind": "source",
+      "name": "patch-2.8.1.tar.xz",
+      "file": "source-patch-2.8.1.tar.xz",
+      "plaintext": {
+        "name": "source-patch-2.8.1.tar.xz",
+        "bytes": 940364,
+        "sha256": "3240c7959c5347c8ed347e3c4201c0337bf4240d5cf09d68889e58eeaba30e17"
+      },
+      "ciphertext": {
+        "name": "source-patch-2.8.1.tar.xz.age",
+        "bytes": 940788,
+        "sha256": "75e6899fcf25d2ea69449d48b9d002eeaad1399889e665e79e069c3add6261e2"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-patch-2.8.1.tar.xz.age.part-000",
+          "cid": "bafkreidv42ez7tzf2lvgsre5jc45aaxovlittgej4zs6phqgtq5n2ytb4i",
+          "bytes": 940788,
+          "sha256": "75e6899fcf25d2ea69449d48b9d002eeaad1399889e665e79e069c3add6261e2",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreidv42ez7tzf2lvgsre5jc45aaxovlittgej4zs6phqgtq5n2ytb4i"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-patch-2.8.1.tar.xz.age && age -d -i <age-private-key> source-patch-2.8.1.tar.xz.age > source-patch-2.8.1.tar.xz"
+    },
+    {
+      "kind": "source",
+      "name": "tar-1.35.tar.xz",
+      "file": "source-tar-1.35.tar.xz",
+      "plaintext": {
+        "name": "source-tar-1.35.tar.xz",
+        "bytes": 2317208,
+        "sha256": "4d62ff37342ec7aed748535323930c7cf94acf71c3591882b26a7ea50f3edc16"
+      },
+      "ciphertext": {
+        "name": "source-tar-1.35.tar.xz.age",
+        "bytes": 2317968,
+        "sha256": "1200baff58647636128a2f5d50a9749fe02fe4105e1a9ef7899c1d9dd5e94c97"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-tar-1.35.tar.xz.age.part-000",
+          "cid": "bafkreiasac5p6wdeoy3bfcrplviks5e74ax6iec6dkpppcm4dwo5l2kms4",
+          "bytes": 2317968,
+          "sha256": "1200baff58647636128a2f5d50a9749fe02fe4105e1a9ef7899c1d9dd5e94c97",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreiasac5p6wdeoy3bfcrplviks5e74ax6iec6dkpppcm4dwo5l2kms4"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-tar-1.35.tar.xz.age && age -d -i <age-private-key> source-tar-1.35.tar.xz.age > source-tar-1.35.tar.xz"
+    },
+    {
+      "kind": "source",
+      "name": "gzip-1.15.tar.xz",
+      "file": "source-gzip-1.15.tar.xz",
+      "plaintext": {
+        "name": "source-gzip-1.15.tar.xz",
+        "bytes": 808900,
+        "sha256": "9aa0cc780dec156b8282844833b342ab7cb08c25d2cd9a1869cdd0df31deff48"
+      },
+      "ciphertext": {
+        "name": "source-gzip-1.15.tar.xz.age",
+        "bytes": 809292,
+        "sha256": "7f5829d5689e1936783faf27bd0ea940065db411e561a93a4796db08c666df60"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-gzip-1.15.tar.xz.age.part-000",
+          "cid": "bafkreid7lau5k2e6de3hqp5pe66q5kkaazo3iepfmgutur4w3memmzw7ma",
+          "bytes": 809292,
+          "sha256": "7f5829d5689e1936783faf27bd0ea940065db411e561a93a4796db08c666df60",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreid7lau5k2e6de3hqp5pe66q5kkaazo3iepfmgutur4w3memmzw7ma"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-gzip-1.15.tar.xz.age && age -d -i <age-private-key> source-gzip-1.15.tar.xz.age > source-gzip-1.15.tar.xz"
+    },
+    {
+      "kind": "source",
+      "name": "grep-3.12.tar.xz",
+      "file": "source-grep-3.12.tar.xz",
+      "plaintext": {
+        "name": "source-grep-3.12.tar.xz",
+        "bytes": 1918448,
+        "sha256": "2649b27c0e90e632eadcd757be06c6e9a4f48d941de51e7c0f83ff76408a07b9"
+      },
+      "ciphertext": {
+        "name": "source-grep-3.12.tar.xz.age",
+        "bytes": 1919112,
+        "sha256": "3395f0e07faf954ca602836bb463165d50c07bc7acbb14e1345d4a7cec945cfe"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-grep-3.12.tar.xz.age.part-000",
+          "cid": "bafkreibtsxyoa75psvgkmaudno2ggfs5kdahxr5mxmkocnc5jj6ozfc47y",
+          "bytes": 1919112,
+          "sha256": "3395f0e07faf954ca602836bb463165d50c07bc7acbb14e1345d4a7cec945cfe",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreibtsxyoa75psvgkmaudno2ggfs5kdahxr5mxmkocnc5jj6ozfc47y"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-grep-3.12.tar.xz.age && age -d -i <age-private-key> source-grep-3.12.tar.xz.age > source-grep-3.12.tar.xz"
+    },
+    {
+      "kind": "source",
+      "name": "sed-4.10.tar.xz",
+      "file": "source-sed-4.10.tar.xz",
+      "plaintext": {
+        "name": "source-sed-4.10.tar.xz",
+        "bytes": 1732800,
+        "sha256": "b8e72182b2ec96a3574e2998c47b7aaa64cc20ce000d8e9ac313cc07cecf28c7"
+      },
+      "ciphertext": {
+        "name": "source-sed-4.10.tar.xz.age",
+        "bytes": 1733416,
+        "sha256": "9f4ab3cd5962c8583f4939f708f904ede2919d8f22edc1d38d9baa56f35fa306"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-sed-4.10.tar.xz.age.part-000",
+          "cid": "bafkreie7jkz42wlczbmd6sjz64epsbhn4kiz3dzc5xa5hdm3vjlpgx5day",
+          "bytes": 1733416,
+          "sha256": "9f4ab3cd5962c8583f4939f708f904ede2919d8f22edc1d38d9baa56f35fa306",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreie7jkz42wlczbmd6sjz64epsbhn4kiz3dzc5xa5hdm3vjlpgx5day"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-sed-4.10.tar.xz.age && age -d -i <age-private-key> source-sed-4.10.tar.xz.age > source-sed-4.10.tar.xz"
+    },
+    {
+      "kind": "source",
+      "name": "gawk-5.4.1.tar.xz",
+      "file": "source-gawk-5.4.1.tar.xz",
+      "plaintext": {
+        "name": "source-gawk-5.4.1.tar.xz",
+        "bytes": 3838416,
+        "sha256": "07f6f7342b7febe4313fc2c2542ad93d64fe20ad8717200109f105a826f5fd37"
+      },
+      "ciphertext": {
+        "name": "source-gawk-5.4.1.tar.xz.age",
+        "bytes": 3839544,
+        "sha256": "1dbe8640b4dd9bb9d51c43341d041e7f13abb863c41997d76ee821478f8e5777"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-gawk-5.4.1.tar.xz.age.part-000",
+          "cid": "bafkreia5x2debng5to45khcdgqoqiht7cov3qy6edgl5o3xiefdy7dsxo4",
+          "bytes": 3839544,
+          "sha256": "1dbe8640b4dd9bb9d51c43341d041e7f13abb863c41997d76ee821478f8e5777",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreia5x2debng5to45khcdgqoqiht7cov3qy6edgl5o3xiefdy7dsxo4"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-gawk-5.4.1.tar.xz.age && age -d -i <age-private-key> source-gawk-5.4.1.tar.xz.age > source-gawk-5.4.1.tar.xz"
+    },
+    {
+      "kind": "source",
+      "name": "findutils-4.11.0.tar.xz",
+      "file": "source-findutils-4.11.0.tar.xz",
+      "plaintext": {
+        "name": "source-findutils-4.11.0.tar.xz",
+        "bytes": 2451424,
+        "sha256": "bfd19cb06cc71f3352d567e90284d8cdac02ac89774bbeadf0b533b0c11432fd"
+      },
+      "ciphertext": {
+        "name": "source-findutils-4.11.0.tar.xz.age",
+        "bytes": 2452216,
+        "sha256": "769af60855f90b46aec5a66521e2105823346673bc30f7191f37051fee6d86b8"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-findutils-4.11.0.tar.xz.age.part-000",
+          "cid": "bafkreidwtl3aqvpzbndk5rngmuq6eecyem2gm454gd3rshzxaup643mgxa",
+          "bytes": 2452216,
+          "sha256": "769af60855f90b46aec5a66521e2105823346673bc30f7191f37051fee6d86b8",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreidwtl3aqvpzbndk5rngmuq6eecyem2gm454gd3rshzxaup643mgxa"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-findutils-4.11.0.tar.xz.age && age -d -i <age-private-key> source-findutils-4.11.0.tar.xz.age > source-findutils-4.11.0.tar.xz"
+    },
+    {
+      "kind": "source",
+      "name": "diffutils-3.12.tar.xz",
+      "file": "source-diffutils-3.12.tar.xz",
+      "plaintext": {
+        "name": "source-diffutils-3.12.tar.xz",
+        "bytes": 1938800,
+        "sha256": "7c8b7f9fc8609141fdea9cece85249d308624391ff61dedaf528fcb337727dfd"
+      },
+      "ciphertext": {
+        "name": "source-diffutils-3.12.tar.xz.age",
+        "bytes": 1939464,
+        "sha256": "1d47954dac8d5d0faec029ca50d64f4bc6a7cf5491036851c08ddd2c8ccb35bf"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-diffutils-3.12.tar.xz.age.part-000",
+          "cid": "bafkreia5i6ku3lenluh25qbjzjinmt2ly2t46veranufdqen3uwizszvx4",
+          "bytes": 1939464,
+          "sha256": "1d47954dac8d5d0faec029ca50d64f4bc6a7cf5491036851c08ddd2c8ccb35bf",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreia5i6ku3lenluh25qbjzjinmt2ly2t46veranufdqen3uwizszvx4"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-diffutils-3.12.tar.xz.age && age -d -i <age-private-key> source-diffutils-3.12.tar.xz.age > source-diffutils-3.12.tar.xz"
+    },
+    {
+      "kind": "source",
+      "name": "xz-5.8.4.tar.xz",
+      "file": "source-xz-5.8.4.tar.xz",
+      "plaintext": {
+        "name": "source-xz-5.8.4.tar.xz",
+        "bytes": 1567192,
+        "sha256": "4ce24038fd4221e0d13bc1a2de7a4db56e90b92b3bf75321f6c14be73f65de4b"
+      },
+      "ciphertext": {
+        "name": "source-xz-5.8.4.tar.xz.age",
+        "bytes": 1567760,
+        "sha256": "723510f73531ba4a8a72b888369dd236d6a0a79d2273d766e9ec2eaa36c0c395"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-xz-5.8.4.tar.xz.age.part-000",
+          "cid": "bafkreidsguiponjrxjfiu4vyra3j3urw22qkphjcoplwn2pmf2vdnqgdsu",
+          "bytes": 1567760,
+          "sha256": "723510f73531ba4a8a72b888369dd236d6a0a79d2273d766e9ec2eaa36c0c395",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreidsguiponjrxjfiu4vyra3j3urw22qkphjcoplwn2pmf2vdnqgdsu"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-xz-5.8.4.tar.xz.age && age -d -i <age-private-key> source-xz-5.8.4.tar.xz.age > source-xz-5.8.4.tar.xz"
+    },
+    {
+      "kind": "source",
+      "name": "bzip2-1.0.8.tar.gz",
+      "file": "source-bzip2-1.0.8.tar.gz",
+      "plaintext": {
+        "name": "source-bzip2-1.0.8.tar.gz",
+        "bytes": 810029,
+        "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269"
+      },
+      "ciphertext": {
+        "name": "source-bzip2-1.0.8.tar.gz.age",
+        "bytes": 810421,
+        "sha256": "715ceab2fbe51d17020d733a9706d596916e48c6f3aea1b8abc77c4dc073381d"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-bzip2-1.0.8.tar.gz.age.part-000",
+          "cid": "bafkreidrltvlf67fdulqedlthklqnvmwsfxerrxtv2q3rk6hprg4a4zydu",
+          "bytes": 810421,
+          "sha256": "715ceab2fbe51d17020d733a9706d596916e48c6f3aea1b8abc77c4dc073381d",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreidrltvlf67fdulqedlthklqnvmwsfxerrxtv2q3rk6hprg4a4zydu"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-bzip2-1.0.8.tar.gz.age && age -d -i <age-private-key> source-bzip2-1.0.8.tar.gz.age > source-bzip2-1.0.8.tar.gz"
+    },
+    {
+      "kind": "source",
+      "name": "binutils-with-gold-2.46.tar.bz2",
+      "file": "source-binutils-with-gold-2.46.tar.bz2",
+      "plaintext": {
+        "name": "source-binutils-with-gold-2.46.tar.bz2",
+        "bytes": 41610761,
+        "sha256": "b8c9a3d796dc0b0e8ea935dc24c5c8d6f345eb177ada5ac6a5b1122c77d62158"
+      },
+      "ciphertext": {
+        "name": "source-binutils-with-gold-2.46.tar.bz2.age",
+        "bytes": 41621105,
+        "sha256": "cdc6b00797807db718cece748f4967bd72a29cb3225d21801a981145e136e7ca"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-binutils-with-gold-2.46.tar.bz2.age.part-000",
+          "cid": "bafkreid3jleopdnbwmtnbfai2pexjtbpgbwizlrqbgxyu656qyafqimqmm",
+          "bytes": 20971520,
+          "sha256": "7b4ac8e78da1b326d09408d3c974cc2f306c8cae3009af8a7bbe860058219063",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreid3jleopdnbwmtnbfai2pexjtbpgbwizlrqbgxyu656qyafqimqmm"
+        },
+        {
+          "index": 1,
+          "name": "source-binutils-with-gold-2.46.tar.bz2.age.part-001",
+          "cid": "bafkreidyuybvpqtxm7g775wotks34nlzwqt3vxxoar4k3lxjvhygbfnerq",
+          "bytes": 20649585,
+          "sha256": "78a60357c27767cdfff6ce9aa5be3579b427badeee0478adaee9a9f06095a48c",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreidyuybvpqtxm7g775wotks34nlzwqt3vxxoar4k3lxjvhygbfnerq"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-binutils-with-gold-2.46.tar.bz2.age && age -d -i <age-private-key> source-binutils-with-gold-2.46.tar.bz2.age > source-binutils-with-gold-2.46.tar.bz2"
+    },
+    {
+      "kind": "source",
+      "name": "glibc-2.44.tar.xz",
+      "file": "source-glibc-2.44.tar.xz",
+      "plaintext": {
+        "name": "source-glibc-2.44.tar.xz",
+        "bytes": 20620544,
+        "sha256": "37f600f2bef3c5e8300147059568b2a2e40a7ad6ccc65ce942556d49429cc667"
+      },
+      "ciphertext": {
+        "name": "source-glibc-2.44.tar.xz.age",
+        "bytes": 20625768,
+        "sha256": "0c8f910cc2eebf1be0d5e0874ec8ddfe2b921f1d81ee823d5ca0f9d690ad4103"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-glibc-2.44.tar.xz.age.part-000",
+          "cid": "bafkreiamr6iqzqxox4n6bvpaq5hmrxp6fojb6hmb52bd2xfa7hljblkbam",
+          "bytes": 20625768,
+          "sha256": "0c8f910cc2eebf1be0d5e0874ec8ddfe2b921f1d81ee823d5ca0f9d690ad4103",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreiamr6iqzqxox4n6bvpaq5hmrxp6fojb6hmb52bd2xfa7hljblkbam"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-glibc-2.44.tar.xz.age && age -d -i <age-private-key> source-glibc-2.44.tar.xz.age > source-glibc-2.44.tar.xz"
+    },
+    {
+      "kind": "source",
+      "name": "gcc-14.4.0.tar.xz",
+      "file": "source-gcc-14.4.0.tar.xz",
+      "plaintext": {
+        "name": "source-gcc-14.4.0.tar.xz",
+        "bytes": 91586872,
+        "sha256": "752b6f567beac83159c77a7680b1316bdd784738bff9a9d070112c09da90f6d9"
+      },
+      "ciphertext": {
+        "name": "source-gcc-14.4.0.tar.xz.age",
+        "bytes": 91609424,
+        "sha256": "8472656d9be0bba6dff25be9dd62787dab36b2b035f46a191eec0d9e008cd811"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "source-gcc-14.4.0.tar.xz.age.part-000",
+          "cid": "bafkreiau73pt2ri2kfiih27qcu7rrinxzudptjk4tlydcz3tyssb7b46zi",
+          "bytes": 20971520,
+          "sha256": "14fedf3d451a515083ebf0153f18a1b7cd06f9a55c9af0316773c4a41f879eca",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreiau73pt2ri2kfiih27qcu7rrinxzudptjk4tlydcz3tyssb7b46zi"
+        },
+        {
+          "index": 1,
+          "name": "source-gcc-14.4.0.tar.xz.age.part-001",
+          "cid": "bafkreibykwru7fnsgt6237qmqpyohzljdiih7vrqkvvpb7bq7dhkj7nbwi",
+          "bytes": 20971520,
+          "sha256": "3855a34f95b234fdadfe0c83f0e3e5691a107fd630556af0fc30f8cea4fda1b2",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreibykwru7fnsgt6237qmqpyohzljdiih7vrqkvvpb7bq7dhkj7nbwi"
+        },
+        {
+          "index": 2,
+          "name": "source-gcc-14.4.0.tar.xz.age.part-002",
+          "cid": "bafkreihpmle3k5tlynsvsjc72pz6ulwfkq2f6eaebvxmxmor5nelxbcdu4",
+          "bytes": 20971520,
+          "sha256": "ef62c9b5766bc36559245fd3f3ea2ec554345f10040d6ecbb1d1eb48bb8443a7",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreihpmle3k5tlynsvsjc72pz6ulwfkq2f6eaebvxmxmor5nelxbcdu4"
+        },
+        {
+          "index": 3,
+          "name": "source-gcc-14.4.0.tar.xz.age.part-003",
+          "cid": "bafkreigkl74uppe5lssf5xamvk3yh2mjoc7mmn3pkdj2gh4lgsnyjpdlxe",
+          "bytes": 20971520,
+          "sha256": "ca5ff947bc9d5ca45edc0caab783e98970bec6376f50d3a31f8b349b84bc6bb9",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreigkl74uppe5lssf5xamvk3yh2mjoc7mmn3pkdj2gh4lgsnyjpdlxe"
+        },
+        {
+          "index": 4,
+          "name": "source-gcc-14.4.0.tar.xz.age.part-004",
+          "cid": "bafkreig5bgatjzud5vfx7zirvwzxof6a5ws7hppdahu66kg4pfvmtizvrm",
+          "bytes": 7723344,
+          "sha256": "dd098134e683ed4b7fe511adb37717c0eda5f3bde301e9ef28dc796ac9a3358b",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreig5bgatjzud5vfx7zirvwzxof6a5ws7hppdahu66kg4pfvmtizvrm"
+        }
+      ],
+      "reassemble": "cat chunks in order > source-gcc-14.4.0.tar.xz.age && age -d -i <age-private-key> source-gcc-14.4.0.tar.xz.age > source-gcc-14.4.0.tar.xz"
+    },
+    {
+      "kind": "binary",
+      "name": "busybox-static-1.37.0",
+      "file": "binary-busybox-static-1.37.0.tar.gz",
+      "plaintext": {
+        "name": "binary-busybox-static-1.37.0.tar.gz",
+        "bytes": 816050,
+        "sha256": "0854d7b4e837d3749a7cce312f5eafeb788160618096b14cef0fb58c9a218182"
+      },
+      "ciphertext": {
+        "name": "binary-busybox-static-1.37.0.tar.gz.age",
+        "bytes": 816442,
+        "sha256": "403db0d5303c93d212f149f5dbf974d16f8bfd9bf19964fa809c3de2d52e67b8"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "binary-busybox-static-1.37.0.tar.gz.age.part-000",
+          "cid": "bafkreicahwynkmb4spjbf4kj6xn7s5grn6f73g7rtfspvae4hxrnklthxa",
+          "bytes": 816442,
+          "sha256": "403db0d5303c93d212f149f5dbf974d16f8bfd9bf19964fa809c3de2d52e67b8",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreicahwynkmb4spjbf4kj6xn7s5grn6f73g7rtfspvae4hxrnklthxa"
+        }
+      ],
+      "reassemble": "cat chunks in order > binary-busybox-static-1.37.0.tar.gz.age && age -d -i <age-private-key> binary-busybox-static-1.37.0.tar.gz.age > binary-busybox-static-1.37.0.tar.gz"
+    },
+    {
+      "kind": "binary",
+      "name": "bash-static-5.3p20",
+      "file": "binary-bash-static-5.3p20.tar.gz",
+      "plaintext": {
+        "name": "binary-bash-static-5.3p20.tar.gz",
+        "bytes": 932929,
+        "sha256": "f036b0ae1ddb09e868a84dfa39d687fe0460094880ec9b0aa03bf9fb2cd3c1d1"
+      },
+      "ciphertext": {
+        "name": "binary-bash-static-5.3p20.tar.gz.age",
+        "bytes": 933353,
+        "sha256": "986893f1740ce41ad57fbfc695a5f5ec5fcbf10b343b725198a9599feb5765fd"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "binary-bash-static-5.3p20.tar.gz.age.part-000",
+          "cid": "bafkreieyncj7c5am4qnnk757y2k2l5pml7f7cczuhnzfdgfjlgp6wv3f7u",
+          "bytes": 933353,
+          "sha256": "986893f1740ce41ad57fbfc695a5f5ec5fcbf10b343b725198a9599feb5765fd",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreieyncj7c5am4qnnk757y2k2l5pml7f7cczuhnzfdgfjlgp6wv3f7u"
+        }
+      ],
+      "reassemble": "cat chunks in order > binary-bash-static-5.3p20.tar.gz.age && age -d -i <age-private-key> binary-bash-static-5.3p20.tar.gz.age > binary-bash-static-5.3p20.tar.gz"
+    },
+    {
+      "kind": "binary",
+      "name": "tinycc-0.9.27-unstable-2026-09-22",
+      "file": "binary-tinycc-0.9.27-unstable-2026-09-22.tar.gz",
+      "plaintext": {
+        "name": "binary-tinycc-0.9.27-unstable-2026-09-22.tar.gz",
+        "bytes": 19981807,
+        "sha256": "9697dbba39432f6073a40d562a840370ade0c20bc94498a6f648b75740e2ddf6"
+      },
+      "ciphertext": {
+        "name": "binary-tinycc-0.9.27-unstable-2026-09-22.tar.gz.age",
+        "bytes": 19986871,
+        "sha256": "1894f33aba38122caf43e3ac17b5c7db8165d2ef9aafecd6e3468d992aedafad"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "binary-tinycc-0.9.27-unstable-2026-09-22.tar.gz.age.part-000",
+          "cid": "bafkreiaystztvoryciwk6q7dvql3lr63qfs5f342v7wnny2grwmsv3npvu",
+          "bytes": 19986871,
+          "sha256": "1894f33aba38122caf43e3ac17b5c7db8165d2ef9aafecd6e3468d992aedafad",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreiaystztvoryciwk6q7dvql3lr63qfs5f342v7wnny2grwmsv3npvu"
+        }
+      ],
+      "reassemble": "cat chunks in order > binary-tinycc-0.9.27-unstable-2026-09-22.tar.gz.age && age -d -i <age-private-key> binary-tinycc-0.9.27-unstable-2026-09-22.tar.gz.age > binary-tinycc-0.9.27-unstable-2026-09-22.tar.gz"
+    },
+    {
+      "kind": "binary",
+      "name": "gnumake-4.4.1",
+      "file": "binary-gnumake-4.4.1.tar.gz",
+      "plaintext": {
+        "name": "binary-gnumake-4.4.1.tar.gz",
+        "bytes": 13775542,
+        "sha256": "3dffbc9416f370986b52bc74f5ebf9121b19c7d5409bab0ebd7a9c7990c02c3a"
+      },
+      "ciphertext": {
+        "name": "binary-gnumake-4.4.1.tar.gz.age",
+        "bytes": 13779102,
+        "sha256": "6712a9071aacb8f781bda3d9bda945d12c3319eebc0350cc8e6becfe0e176226"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "binary-gnumake-4.4.1.tar.gz.age.part-000",
+          "cid": "bafkreidhckuqogvmxd3ydpnd3g62srorfqzrt3v4animzdtl5t7a4f3cey",
+          "bytes": 13779102,
+          "sha256": "6712a9071aacb8f781bda3d9bda945d12c3319eebc0350cc8e6becfe0e176226",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreidhckuqogvmxd3ydpnd3g62srorfqzrt3v4animzdtl5t7a4f3cey"
+        }
+      ],
+      "reassemble": "cat chunks in order > binary-gnumake-4.4.1.tar.gz.age && age -d -i <age-private-key> binary-gnumake-4.4.1.tar.gz.age > binary-gnumake-4.4.1.tar.gz"
+    },
+    {
+      "kind": "support",
+      "name": "bootstrap-chroot-scripts",
+      "file": "support-bootstrap-chroot-scripts.tar.gz",
+      "plaintext": {
+        "name": "support-bootstrap-chroot-scripts.tar.gz",
+        "bytes": 3171,
+        "sha256": "abe77567a61313205b656d0c95ed693e8ccac1e4e531c13f3daa6899e0fb8358"
+      },
+      "ciphertext": {
+        "name": "support-bootstrap-chroot-scripts.tar.gz.age",
+        "bytes": 3371,
+        "sha256": "489ec3afc5b956e62ef21fdc042c51cf8723cbefcd703b0ba31b628be48cfabc"
+      },
+      "chunks": [
+        {
+          "index": 0,
+          "name": "support-bootstrap-chroot-scripts.tar.gz.age.part-000",
+          "cid": "bafkreicit3b27rnzk3tc54q73qccyuopq4r4x36noa5qxiy3mkf6jdh2xq",
+          "bytes": 3371,
+          "sha256": "489ec3afc5b956e62ef21fdc042c51cf8723cbefcd703b0ba31b628be48cfabc",
+          "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreicit3b27rnzk3tc54q73qccyuopq4r4x36noa5qxiy3mkf6jdh2xq"
+        }
+      ],
+      "reassemble": "cat chunks in order > support-bootstrap-chroot-scripts.tar.gz.age && age -d -i <age-private-key> support-bootstrap-chroot-scripts.tar.gz.age > support-bootstrap-chroot-scripts.tar.gz"
+    }
+  ],
+  "full_stack": {
+    "name": "freebuff2-bootstrap",
+    "version": "0.1.0",
+    "manifest": {
+      "name": "freebuff2-bootstrap-0.1.0.manifest.json",
+      "cid": "bafkreihr5mkxpcmh3piub4g345wdkijve47dctlh6a7a43tpgqs4rznv24",
+      "bytes": 5614,
+      "sha256": "f1eb15778987dbd140f0dbe76c352135273e314d67f03e0e6e6f3425c8e5b5d7",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreihr5mkxpcmh3piub4g345wdkijve47dctlh6a7a43tpgqs4rznv24"
+    },
+    "plaintext": {
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst",
+      "bytes": 213388534,
+      "sha256": "572a2a40da21136dca967e3302ec4c6d76a7338681bd53d7c8dd0313fa9266ad"
+    },
+    "ciphertext": {
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst.age",
+      "bytes": 213440830,
+      "sha256": "de3405768032a8b1e3ce02770706d29da5148fbc25e6dda66c1a1a00e0f423f4"
+    },
+    "chunk_count": 11,
+    "reassemble": "cat chunks in order > bundle.age && age -d -i <keys.txt> bundle.age | zstd -dc | tar -xf - -C rootfs"
+  },
+  "share_hint": "Share one package entry (its chunks + manifest URL) or the full_stack entry with a partner; all payloads are age ciphertext.",
+  "github": "https://github.com/jmikedupont2/freebuff2",
+  "manifest": {
+    "name": "freebuff2-bootstrap-packages-0.1.0.manifest.json",
+    "cid": "bafkreicrqgtb3xgklolulw55oi6rzmkeo3t2ahfganccnddwdup3reikf4",
+    "bytes": 30882,
+    "sha256": "5181a61ddcca5b9745dbbd723d1cb14476e7a01ca60344268c761d1fb8910a2f",
+    "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreicrqgtb3xgklolulw55oi6rzmkeo3t2ahfganccnddwdup3reikf4"
+  },
+  "nix_output": "/nix/store/lpbpcwpj605175jk64l1j7vn18mrsdsw-freebuff2-bootstrap-packages-0.1.0"
+}

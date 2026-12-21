@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>freebuff2 artifact aggregator</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 1100px; margin: 2rem auto; padding: 0 1rem 3rem; background: #0b0f0c; color: #d6ead6; }
+  h1 { font-size: 1.6rem; margin-bottom: .2rem; }
+  h2 { font-size: 1.15rem; margin: 0 0 .5rem; }
+  a { color: #7fdcff; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #c8ffd0; word-break: break-all; }
+  .muted { color: #8aa08a; font-size: 13px; }
+  .card { border: 1px solid #22382a; background: #111812; padding: 14px 16px; border-radius: 10px; margin: 1rem 0; }
+  .artifact { border: 1px solid #22382a; background: #0d130e; border-radius: 10px; padding: 12px 14px; margin: 10px 0; }
+  .artifact h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 8px 0; }
+  .meta { display: grid; grid-template-columns: max-content 1fr; gap: 2px 10px; font-size: 13px; }
+  .meta div:nth-child(odd) { color: #8aa08a; }
+  pre { background: #060906; border: 1px solid #1c3525; border-radius: 6px; padding: 10px; overflow: auto; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<h1>freebuff2 artifact aggregator</h1>
+<p class="muted">Generated 2026-12-21T21:54:14Z · version 0.1.0 · commit <a href="https://github.com/jmikedupont2/freebuff2/commit/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce"><code>e8f21ee4eb05</code></a> · <a href="/artifacts.json">artifacts.json</a></p>
+<section class="card">
+<h2>Central chat room</h2>
+<p>Aggregator room ID: <code>3f073bc5184191a16579f302e999e1a6934f09f534e2954307bb288a05b9dcc8</code></p>
+<p><a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=3f073bc5184191a16579f302e999e1a6934f09f534e2954307bb288a05b9dcc8">Open the central aggregator chat room</a></p>
+<p class="muted">Every binary/artifact has its own room below; all rooms use the same-origin relay <code>/relay</code>.</p>
+</section>
+<section class="card">
+<h2>Git and source</h2>
+<p>Repository: <a href="https://github.com/jmikedupont2/freebuff2">https://github.com/jmikedupont2/freebuff2</a></p>
+<p>Commit: <a href="https://github.com/jmikedupont2/freebuff2/commit/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce"><code>e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce</code></a></p>
+<p>Source archive: <a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreifisz3j6d5okpsclasivqqyrfh56xv3smeustiwocgdq4dyzklzv4">ipfs://bafkreifisz3j6d5okpsclasivqqyrfh56xv3smeustiwocgdq4dyzklzv4</a> · <code>freebuff2-source</code></p>
+<p>Git bundle (<code>freebuff2-git-bundle</code>): <a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreifexandkhup5mr7bjjieksbxv65gndtzeujibenjsbt3lu46r7gya">download</a> · CID <code>bafkreifexandkhup5mr7bjjieksbxv65gndtzeujibenjsbt3lu46r7gya</code></p>
+<pre>git clone https://github.com/jmikedupont2/freebuff2
+# offline from the bundle:
+git clone freebuff2-0.1.0.bundle</pre>
+</section>
+<section class="card">
+<h2>Nix files</h2>
+<p class="muted">Each derivation is standalone and fetches the exact published bytes by CID and SHA-256.</p>
+<div class="links">
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/flake.nix">flake.nix</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreiak55iwpmqikzp4gyf5wjybnlil4kygwbjxe55ud3dirwywhayq24">flake.nix (IPFS)</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/ipfs-public.nix">ipfs-public.nix</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/ipfs-core-wasm.nix">ipfs-core-wasm.nix</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/zos-ipfs-public.nix">zos-ipfs-public.nix</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/freebuff2-chat-client.nix">freebuff2-chat-client.nix</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/freebuff2-source.nix">freebuff2-source.nix</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/freebuff2-git-bundle.nix">freebuff2-git-bundle.nix</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/flake.nix">flake.nix</a>
+</div>
+<pre>nix-build -E &#x27;import (builtins.fetchurl { url = &quot;https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/ipfs-public.nix&quot;; hash = &quot;sha256-s20N+Ik80TCEmL/O6i55/jJ7DWKixtbCjTggWz0o+VY=&quot;; }) {}&#x27;</pre>
+</section>
+<section class="card">
+<h2>Binaries and files</h2>
+<p class="muted">Each item has IPFS download, Nix derivation, Git source links, and its own chat room.</p>
+<article class="artifact">
+<h3>ipfs-public <span class="muted">· native-binary · 1031280 bytes</span></h3>
+<p>Native Rust gateway, Kant relay, chat server, and CLI (Linux x86_64).</p>
+<div class="links">
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreibanypmgyrtnsdf5eazrqesleep3aplq2m43cenib6dzeqcmg3mae">IPFS download</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/ipfs-public.nix">Nix file</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreiftnug7rcj42eyijgf7z3vc46p6gj5q2yvcy3lmfdjyebnt2khzky">Nix file (IPFS)</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=3f133cc4e59f8da8f32176541586cc9bef9c473d69c2777254a188c36ace3065">Chat room</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/src/bin/ipfs-public.rs">git:src/bin/ipfs-public.rs</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/src/berths.rs">git:src/berths.rs</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/crates/ipfs-core/src/lib.rs">git:crates/ipfs-core/src/lib.rs</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/Cargo.toml">git:Cargo.toml</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/Cargo.lock">git:Cargo.lock</a>
+</div>
+<div class="meta">
+<div>IPFS CID</div>
+<div><code>bafkreibanypmgyrtnsdf5eazrqesleep3aplq2m43cenib6dzeqcmg3mae</code></div>
+<div>SHA-256</div>
+<div><code>206e1ec362336c865e90198c0925908fd81eb8699cd888d407c3c920261b6c01</code></div>
+<div>Nix hash</div>
+<div><code>sha256-s20N+Ik80TCEmL/O6i55/jJ7DWKixtbCjTggWz0o+VY=</code></div>
+<div>Chat room</div>
+<div><code>3f133cc4e59f8da8f32176541586cc9bef9c473d69c2777254a188c36ace3065</code> · <a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=3f133cc4e59f8da8f32176541586cc9bef9c473d69c2777254a188c36ace3065">open</a></div>
+<div>Git source</div>
+<div>src/bin/ipfs-public.rs, src/berths.rs, crates/ipfs-core/src/lib.rs, Cargo.toml, Cargo.lock</div>
+</div>
+</article>
+<article class="artifact">
+<h3>ipfs-core-wasm <span class="muted">· wasm-core · 70476 bytes</span></h3>
+<p>Shared zero-dependency Kant/chat protocol core compiled to WebAssembly.</p>
+<div class="links">
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreifdq64ekvgarib6srt7zik6ug46udrxhpi5msahvem33qslsffiqu">IPFS download</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/ipfs-core-wasm.nix">Nix file</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreibnkdykw2apwmpykdwosvtzan5cf4fegdngcwn5ckjb5x2wbyeham">Nix file (IPFS)</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=48d7d08585602a6957c3a72cd677a24854a54cf14e1669f396b178c75896b02a">Chat room</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/crates/ipfs-core/src/lib.rs">git:crates/ipfs-core/src/lib.rs</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/assets/chat.js">git:assets/chat.js</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/assets/chat.html">git:assets/chat.html</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/tools/build-wasm.sh">git:tools/build-wasm.sh</a>
+</div>
+<div class="meta">
+<div>IPFS CID</div>
+<div><code>bafkreifdq64ekvgarib6srt7zik6ug46udrxhpi5msahvem33qslsffiqu</code></div>
+<div>SHA-256</div>
+<div><code>a387b84554c08a03e9467fca15ea1b9ea0e373bd1d64807a919bdc24b914a885</code></div>
+<div>Nix hash</div>
+<div><code>sha256-LVDwq2gPsx+FDs6VZ5A3oi8KQw2mFZvRKSHt9WDghwM=</code></div>
+<div>Chat room</div>
+<div><code>48d7d08585602a6957c3a72cd677a24854a54cf14e1669f396b178c75896b02a</code> · <a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=48d7d08585602a6957c3a72cd677a24854a54cf14e1669f396b178c75896b02a">open</a></div>
+<div>Git source</div>
+<div>crates/ipfs-core/src/lib.rs, assets/chat.js, assets/chat.html, tools/build-wasm.sh</div>
+</div>
+</article>
+<article class="artifact">
+<h3>zos-ipfs-public <span class="muted">· zos-ffi-plugin · 613936 bytes</span></h3>
+<p>ZOS FFI cdylib plugin exposing the shared Kant protocol core.</p>
+<div class="links">
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreic3r4z23tfnim5og7u2v6y4ay77lcfuxkzoas6iknirftefn5u5z4">IPFS download</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/zos-ipfs-public.nix">Nix file</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreif6hvdsew735ktfrxae43hfp2l42cljpykzk2h6wrszszi7e6ef4q">Nix file (IPFS)</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=d896fbca5ec9d7f5183c8626b7cebbf67935310374dc27bb2c69d249a7195664">Chat room</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/crates/zos-ipfs-public/src/lib.rs">git:crates/zos-ipfs-public/src/lib.rs</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/crates/zos-ipfs-public/Cargo.toml">git:crates/zos-ipfs-public/Cargo.toml</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/deploy/zos-ipfs-public.manifest.json">git:deploy/zos-ipfs-public.manifest.json</a>
+</div>
+<div class="meta">
+<div>IPFS CID</div>
+<div><code>bafkreic3r4z23tfnim5og7u2v6y4ay77lcfuxkzoas6iknirftefn5u5z4</code></div>
+<div>SHA-256</div>
+<div><code>5b8f33adccad433ae37e9aafb1c063ff588b4bab2e04bc8535112cc856f69dcf</code></div>
+<div>Nix hash</div>
+<div><code>sha256-vj1HIlv76qZY3ATmzlfpfNCWl+FZVo/rRlmWUfJ4heQ=</code></div>
+<div>Chat room</div>
+<div><code>d896fbca5ec9d7f5183c8626b7cebbf67935310374dc27bb2c69d249a7195664</code> · <a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=d896fbca5ec9d7f5183c8626b7cebbf67935310374dc27bb2c69d249a7195664">open</a></div>
+<div>Git source</div>
+<div>crates/zos-ipfs-public/src/lib.rs, crates/zos-ipfs-public/Cargo.toml, deploy/zos-ipfs-public.manifest.json</div>
+</div>
+</article>
+<article class="artifact">
+<h3>freebuff2-chat-client <span class="muted">· browser-chat-client · 34050 bytes</span></h3>
+<p>Browser chat client bundle (chat.html, chat.js, ipfs-core.wasm, door-client.js).</p>
+<div class="links">
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreibys3hcqyd4sd3ytvzj5oamhxoroq6zsvltzb5tvpihse4xfpwk64">IPFS download</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/freebuff2-chat-client.nix">Nix file</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreiazwq3mxsvb25gl7z6lhg5dfxp5fxkdj3dfseksf7secocinib6vq">Nix file (IPFS)</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=c3cdac567c6a4d7496d24af42e8e91fb9eabd0d42621141a480f3cb33005d061">Chat room</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/assets/chat.html">git:assets/chat.html</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/assets/chat.js">git:assets/chat.js</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/assets/ipfs-core.wasm">git:assets/ipfs-core.wasm</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/assets/door-client.js">git:assets/door-client.js</a>
+</div>
+<div class="meta">
+<div>IPFS CID</div>
+<div><code>bafkreibys3hcqyd4sd3ytvzj5oamhxoroq6zsvltzb5tvpihse4xfpwk64</code></div>
+<div>SHA-256</div>
+<div><code>3896ce28607c90f789d729eb80c3ddd1743d995573c87b3abd07913972becaf7</code></div>
+<div>Nix hash</div>
+<div><code>sha256-GbQ2y8qh10y/58s5ujLd/S3UNOxlkRUi/kQThIagPqw=</code></div>
+<div>Chat room</div>
+<div><code>c3cdac567c6a4d7496d24af42e8e91fb9eabd0d42621141a480f3cb33005d061</code> · <a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=c3cdac567c6a4d7496d24af42e8e91fb9eabd0d42621141a480f3cb33005d061">open</a></div>
+<div>Git source</div>
+<div>assets/chat.html, assets/chat.js, assets/ipfs-core.wasm, assets/door-client.js</div>
+</div>
+</article>
+<article class="artifact">
+<h3>freebuff2-source <span class="muted">· git-archive · 149525 bytes</span></h3>
+<p>Git archive of freebuff2 0.1.0 at commit e8f21ee4eb05 for development.</p>
+<div class="links">
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreifisz3j6d5okpsclasivqqyrfh56xv3smeustiwocgdq4dyzklzv4">IPFS download</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/freebuff2-source.nix">Nix file</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreifvveq6qgs5uhuvzygwyzlljvwpr4lpegbr3cuffd5n673wvtqqmq">Nix file (IPFS)</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=d5fc53dbf1d8ce9f550db1beab370ff2e508a54b7f36539574ad08e5a82a82d8">Chat room</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/README.md">git:README.md</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/Cargo.toml">git:Cargo.toml</a>
+<a href="https://github.com/jmikedupont2/freebuff2/blob/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/Cargo.lock">git:Cargo.lock</a>
+<a href="https://github.com/jmikedupont2/freebuff2/tree/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/src/">git:src/</a>
+<a href="https://github.com/jmikedupont2/freebuff2/tree/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/crates/">git:crates/</a>
+<a href="https://github.com/jmikedupont2/freebuff2/tree/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/assets/">git:assets/</a>
+<a href="https://github.com/jmikedupont2/freebuff2/tree/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/cloudflare/">git:cloudflare/</a>
+<a href="https://github.com/jmikedupont2/freebuff2/tree/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/deploy/">git:deploy/</a>
+<a href="https://github.com/jmikedupont2/freebuff2/tree/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/docs/">git:docs/</a>
+<a href="https://github.com/jmikedupont2/freebuff2/tree/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/nix/">git:nix/</a>
+<a href="https://github.com/jmikedupont2/freebuff2/tree/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce/tools/">git:tools/</a>
+</div>
+<div class="meta">
+<div>IPFS CID</div>
+<div><code>bafkreifisz3j6d5okpsclasivqqyrfh56xv3smeustiwocgdq4dyzklzv4</code></div>
+<div>SHA-256</div>
+<div><code>a896769f0fae53e4258248ac218894fdf5ebb9309494d16708c387078ca979af</code></div>
+<div>Nix hash</div>
+<div><code>sha256-takh6Bpdoelc4NbGVrTWz48W8hgx2KhSj63392rOEGQ=</code></div>
+<div>Chat room</div>
+<div><code>d5fc53dbf1d8ce9f550db1beab370ff2e508a54b7f36539574ad08e5a82a82d8</code> · <a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=d5fc53dbf1d8ce9f550db1beab370ff2e508a54b7f36539574ad08e5a82a82d8">open</a></div>
+<div>Git source</div>
+<div>README.md, Cargo.toml, Cargo.lock, src/, crates/, assets/, cloudflare/, deploy/, docs/, nix/, tools/</div>
+</div>
+</article>
+<article class="artifact">
+<h3>freebuff2-git-bundle <span class="muted">· git-bundle · 182820 bytes</span></h3>
+<p>Complete git bundle of freebuff2 at commit e8f21ee4eb05 (clone offline).</p>
+<div class="links">
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreifexandkhup5mr7bjjieksbxv65gndtzeujibenjsbt3lu46r7gya">IPFS download</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/nix/freebuff2-git-bundle.nix">Nix file</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreifwhnrv2f4gepp5tk7rddsmnbfemaqxyywejhwq6sxagfe67nbtiu">Nix file (IPFS)</a>
+<a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=ed81627b451627fd8eedb0d9524890181a9956f5312a07dfdd135a53c880332a">Chat room</a>
+<a href="https://github.com/jmikedupont2/freebuff2/commit/e8f21ee4eb05cda3b2a0357649fb98ef1a81f2ce">Git commit</a>
+</div>
+<div class="meta">
+<div>IPFS CID</div>
+<div><code>bafkreifexandkhup5mr7bjjieksbxv65gndtzeujibenjsbt3lu46r7gya</code></div>
+<div>SHA-256</div>
+<div><code>a4b81a351e8feb23f0a52822a41bd7dd33473c92894048d4c833dae9cf47e6c0</code></div>
+<div>Nix hash</div>
+<div><code>sha256-tjtjXReGI9/Zq/EY5MaEpGAhfGLESe0PSuAxSe+0M0U=</code></div>
+<div>Chat room</div>
+<div><code>ed81627b451627fd8eedb0d9524890181a9956f5312a07dfdd135a53c880332a</code> · <a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=ed81627b451627fd8eedb0d9524890181a9956f5312a07dfdd135a53c880332a">open</a></div>
+<div>Git source</div>
+<div>repository commit</div>
+</div>
+</article>
+</section>
+<p class="muted">Gateway: <a href="https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/artifacts.json">https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/artifacts.json</a> · central room <code>3f073bc5184191a16579f302e999e1a6934f09f534e2954307bb288a05b9dcc8</code></p>
+</body>
+</html>

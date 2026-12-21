@@ -1,0 +1,169 @@
+{
+  "name": "freebuff2-distribution",
+  "version": "0.1.0",
+  "created_at": "2026-12-21T16:49:43Z",
+  "encrypted": true,
+  "encryption": {
+    "scheme": "age",
+    "recipient": "age1qauw7gyzue9psh4rkyedg567e9qywtd6l7hmpgcqs3mml4mmyalq4292rj",
+    "private_key_hint": "use the age key at SOPS_AGE_KEY_FILE (~/.config/sops/age/keys.txt on the publisher)"
+  },
+  "iso": {
+    "name": "freebuff2-distribution-0.1.0.iso",
+    "bytes": 234881024,
+    "sha256": "981a85470ffb2bc0712bf30a39980b2cdd49920a77c8a4a638a935cedb9a434e"
+  },
+  "ciphertext": {
+    "name": "freebuff2-distribution-0.1.0.iso.age",
+    "bytes": 234938552,
+    "sha256": "1636599eac8bc6596d2d10613c72c31899ae34eb6f89be1ff1b4f12f0fef78f8"
+  },
+  "chunk_bytes_setting": "20M",
+  "chunks": [
+    {
+      "index": 0,
+      "name": "freebuff2-distribution-0.1.0.iso.age.part-000",
+      "cid": "bafkreihpxhbqsfgckbwmbexb6c726p7lmgdsz2d6dnahrncuo7jcjabt5q",
+      "bytes": 20971520,
+      "sha256": "efb9c30914c2506cc092e1f0bfaf3feb61872ce87e1b4078b45477d2248033ec",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreihpxhbqsfgckbwmbexb6c726p7lmgdsz2d6dnahrncuo7jcjabt5q"
+    },
+    {
+      "index": 1,
+      "name": "freebuff2-distribution-0.1.0.iso.age.part-001",
+      "cid": "bafkreiddmspahkbbzhnkwhgixxzcvup4q3lhpnl4dj2nnlncr62buk7uly",
+      "bytes": 20971520,
+      "sha256": "63649e03a821c9daab1cc8bdf22ad1fc86d677b57c1a74d6ada28fb41a2bf45e",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreiddmspahkbbzhnkwhgixxzcvup4q3lhpnl4dj2nnlncr62buk7uly"
+    },
+    {
+      "index": 2,
+      "name": "freebuff2-distribution-0.1.0.iso.age.part-002",
+      "cid": "bafkreie2743ifcge7qz3zuqmt6dcezaki6pjgbiqo2xjtsvdys7flnm4re",
+      "bytes": 20971520,
+      "sha256": "9aff368288c4fc33bcd20c9f8622640a479e93051076ae99caa3c4be55b59c89",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreie2743ifcge7qz3zuqmt6dcezaki6pjgbiqo2xjtsvdys7flnm4re"
+    },
+    {
+      "index": 3,
+      "name": "freebuff2-distribution-0.1.0.iso.age.part-003",
+      "cid": "bafkreibeio3waledagbrajyvgkxe3djety62t3m7idbtjh4ov5vjcylvty",
+      "bytes": 20971520,
+      "sha256": "2443b7602c83018310271532ae4d8d249e3da9ed9f40c3349f8eaf6a9161759e",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreibeio3waledagbrajyvgkxe3djety62t3m7idbtjh4ov5vjcylvty"
+    },
+    {
+      "index": 4,
+      "name": "freebuff2-distribution-0.1.0.iso.age.part-004",
+      "cid": "bafkreianj3r5ckuxixv7umck6koik766my3ae4pkvt5dtonpagmqizr6ki",
+      "bytes": 20971520,
+      "sha256": "0d4ee3d12a9745ebfa304af29c857fde66360271eaacfa39b9af019904663e52",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreianj3r5ckuxixv7umck6koik766my3ae4pkvt5dtonpagmqizr6ki"
+    },
+    {
+      "index": 5,
+      "name": "freebuff2-distribution-0.1.0.iso.age.part-005",
+      "cid": "bafkreiftlkhnkio7cg3vx5yzgumrkv2zjdgoxygakihu6egtcjlkfmdz3a",
+      "bytes": 20971520,
+      "sha256": "b35a8ed521df11b75bf719351915575948ccebe0c0520f4f10d31256a2b079d8",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreiftlkhnkio7cg3vx5yzgumrkv2zjdgoxygakihu6egtcjlkfmdz3a"
+    },
+    {
+      "index": 6,
+      "name": "freebuff2-distribution-0.1.0.iso.age.part-006",
+      "cid": "bafkreicocfiyxsrc2qn443jsf7rp3uxifmre7vc4u7lswshwb3lc3wis3e",
+      "bytes": 20971520,
+      "sha256": "4e11518bca22d41bce6d322fe2fdd2e82b224fd45ca7d72b48f60ed62dd912d9",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreicocfiyxsrc2qn443jsf7rp3uxifmre7vc4u7lswshwb3lc3wis3e"
+    },
+    {
+      "index": 7,
+      "name": "freebuff2-distribution-0.1.0.iso.age.part-007",
+      "cid": "bafkreiazjzoc4ladz522zdjg4ecaxdgfznqs3fr32ltlaeiteybvkn3qg4",
+      "bytes": 20971520,
+      "sha256": "194e5c2e2c03cf75ac8d26e1040b8cc5cb612d963bd2e6b01113260355377037",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreiazjzoc4ladz522zdjg4ecaxdgfznqs3fr32ltlaeiteybvkn3qg4"
+    },
+    {
+      "index": 8,
+      "name": "freebuff2-distribution-0.1.0.iso.age.part-008",
+      "cid": "bafkreicgrn7quieigsvxp5sxpavqtgrtcxvdm5hjjndtptetc7etulqa7a",
+      "bytes": 20971520,
+      "sha256": "468b7f0a208834ab77f657782b099a3315ea3674e94b4737cc9317c93a2e00f8",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreicgrn7quieigsvxp5sxpavqtgrtcxvdm5hjjndtptetc7etulqa7a"
+    },
+    {
+      "index": 9,
+      "name": "freebuff2-distribution-0.1.0.iso.age.part-009",
+      "cid": "bafkreidyqgppluwvd3dgtidcyfaxxdwzxmonsp5a3s434k7rcrkn2c5z4u",
+      "bytes": 20971520,
+      "sha256": "78819ef5d2d51ec669a062c1417b8ed9bb1cd93fa0dcb9be2bf11454dd0bb9e5",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreidyqgppluwvd3dgtidcyfaxxdwzxmonsp5a3s434k7rcrkn2c5z4u"
+    },
+    {
+      "index": 10,
+      "name": "freebuff2-distribution-0.1.0.iso.age.part-010",
+      "cid": "bafkreibug2jxrbp7mjkwtu2jf2yjjoyq2f5tobol4ziekxagtwfndf7fcu",
+      "bytes": 20971520,
+      "sha256": "3436937885ff625569d3492eb094bb10d17b3705cbe650455c069d8ad197e515",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreibug2jxrbp7mjkwtu2jf2yjjoyq2f5tobol4ziekxagtwfndf7fcu"
+    },
+    {
+      "index": 11,
+      "name": "freebuff2-distribution-0.1.0.iso.age.part-011",
+      "cid": "bafkreihorayuy5bt2iu2a7fydb5t24zqf3ln6shbpsqqjon5acxwf2sipu",
+      "bytes": 4251832,
+      "sha256": "ee88314c7433d229a07cb8187b3d73302ed6df48e17ca104b9bd00af62ea487d",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreihorayuy5bt2iu2a7fydb5t24zqf3ln6shbpsqqjon5acxwf2sipu"
+    }
+  ],
+  "reassemble": "cat chunks in order > freebuff2-distribution.iso.age && age -d -i <keys.txt> freebuff2-distribution.iso.age > freebuff2-distribution.iso",
+  "boot": "BIOS/El Torito via syslinux isolinux; kernel pkgs.linuxPackages.kernel (6.18.68); gzip cpio initramfs = bootstrap rootfs + /develop + /init",
+  "about": "Bootable live distribution disk. The initramfs root is the Nix-built bootstrap rootfs with /src sources, TinyCC/GNU make seed, and /develop tooling.",
+  "develop_tree": [
+    "README.md",
+    "Cargo.toml",
+    "docs/",
+    "tools/",
+    "src/",
+    "assets/",
+    "nix/",
+    "publish/bootstrap-latest.json",
+    "publish/bootstrap-packages-latest.json"
+  ],
+  "full_stack": {
+    "manifest": {
+      "name": "freebuff2-bootstrap-0.1.0.manifest.json",
+      "cid": "bafkreihr5mkxpcmh3piub4g345wdkijve47dctlh6a7a43tpgqs4rznv24",
+      "bytes": 5614,
+      "sha256": "f1eb15778987dbd140f0dbe76c352135273e314d67f03e0e6e6f3425c8e5b5d7",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreihr5mkxpcmh3piub4g345wdkijve47dctlh6a7a43tpgqs4rznv24"
+    },
+    "chunks": 11,
+    "plaintext": {
+      "name": "freebuff2-bootstrap-0.1.0.tar.zst",
+      "bytes": 213388534,
+      "sha256": "572a2a40da21136dca967e3302ec4c6d76a7338681bd53d7c8dd0313fa9266ad"
+    }
+  },
+  "packages": {
+    "manifest": {
+      "name": "freebuff2-bootstrap-packages-0.1.0.manifest.json",
+      "cid": "bafkreicrqgtb3xgklolulw55oi6rzmkeo3t2ahfganccnddwdup3reikf4",
+      "bytes": 30882,
+      "sha256": "5181a61ddcca5b9745dbbd723d1cb14476e7a01ca60344268c761d1fb8910a2f",
+      "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreicrqgtb3xgklolulw55oi6rzmkeo3t2ahfganccnddwdup3reikf4"
+    },
+    "package_count": 24,
+    "chunk_count": 29
+  },
+  "github": "https://github.com/jmikedupont2/freebuff2",
+  "manifest": {
+    "name": "freebuff2-distribution-0.1.0.manifest.json",
+    "cid": "bafkreifkncetecf7i2htuijpkwxg5nnq3jwmxymespdjen6zfo6vx4bqee",
+    "bytes": 7424,
+    "sha256": "aa68893208bf468f3a212f55ae6eb5b0da6ccbe18493c69237d92bbd5bf03021",
+    "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreifkncetecf7i2htuijpkwxg5nnq3jwmxymespdjen6zfo6vx4bqee"
+  },
+  "nix_output": "/nix/store/9jh4glxbqa33rdbrcmzjsciqhrmfns7c-freebuff2-distribution-0.1.0.iso"
+}

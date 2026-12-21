@@ -1,0 +1,46 @@
+freebuff2 bootstrap chroot
+=========================
+
+This rootfs is a clean, Nix-built bootstrap environment. It carries its own
+static rescue shell, seed C toolchain, make, and offline sources. It does not
+bind the host root or host package manager.
+
+Layout
+------
+/bin/busybox         static Nix busybox (all applets symlinked in /bin)
+/bin/bash            static Nix bash
+/bootstrap/bin/tcc   Nix-built TinyCC seed (closure in /nix/store)
+/bootstrap/bin/make  Nix-built GNU make seed (closure in /nix/store)
+/bootstrap/env.sh    PATH=/bootstrap/bin:/bin, CC=tcc
+/bootstrap/bootstrap.sh  staged bootstrap driver
+/bootstrap/verify.sh     sanity checks
+/nix/store/          only the closure needed by the seed tools
+/src/                bootstrap source archives + SHA256SUMS + BOOTSTRAP-SOURCES.txt
+
+Run inside a chroot (as root, so /dev nodes and /proc can be created):
+
+    chroot <rootfs> /bin/sh /bootstrap/bootstrap.sh all
+    chroot <rootfs> /bin/sh /bootstrap/verify.sh
+
+Stages
+------
+all     init + stage0 + stage1 + rebuild TinyCC from source with seed tcc
+stage0  verify static busybox
+stage1  verify static bash/tcc/make, source checksums, compile+run hello
+tinycc  unpack /src/tinycc-3dc99db.tar.gz, configure/build/install with seed
+        tcc into /bootstrap/out/tcc, compile+run hello with the rebuilt tcc
+mes     optional: unpack GNU Mes 0.27.1 under /build; configure/build runs with
+        tcc only if Guile + Nyacc are present (not bundled in this seed)
+
+Sources included
+----------------
+GNU Mes 0.27.1, TinyCC (3dc99db), GNU coreutils 9.12, bash 5.3, make 4.4.1,
+musl 1.2.6, binutils 2.46, glibc 2.44, gcc 14.4.0, plus patch, tar, gzip,
+grep, sed, gawk, findutils, diffutils, xz, and bzip2. All files were resolved
+by Nix; see /src/BOOTSTRAP-SOURCES.txt for exact store paths.
+
+Encryption
+----------
+The published archive is age-encrypted by the host publish script. Decrypt
+with the matching private key before extracting this rootfs; see the repo's
+docs/BOOTSTRAP.md.

@@ -1,0 +1,22 @@
+[Unit]
+Description=freebuff2 Kant relay (Rust) + room chat client
+Documentation=https://github.com/jmikedupont2/freebuff2
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=freebuff2
+Group=freebuff2
+ExecStart=/opt/freebuff2/bin/ipfs-public relay --bind 127.0.0.1:8787 --state-dir /var/lib/freebuff2-relay
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/freebuff2-relay
+StateDirectory=freebuff2-relay
+
+[Install]
+WantedBy=multi-user.target

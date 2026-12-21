@@ -1,0 +1,14 @@
+{
+  "protocol": "kant-tile/1",
+  "name": "ipfs-public",
+  "title": "IPFS Public + Kant chat core",
+  "version": "0.1.0",
+  "description": "Rust/WASM shared core tile: witness, room derivation, chat line encode/parse, invite parsing, relay/chat endpoints.",
+  "provider": {
+    "kind": "http",
+    "base": "http://127.0.0.1:8788/tile/ipfs-public",
+    "timeout_ms": 3000
+  },
+  "tags": ["zos", "ipfs", "chat", "relay", "wasm", "rust"],
+  "source": "/home/mdupont/projects/freebuff2/crates/ipfs-core"
+}

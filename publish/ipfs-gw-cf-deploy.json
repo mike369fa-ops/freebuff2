@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-21T22:00:57Z",
+  "worker": "https://ipfs-public.jmikedupont2.workers.dev",
+  "bundle": {
+    "cid": "bafkreifwikpmgcgeubdfr245ch7mbmycrn62vvmmoof2p6bgmy2fipu4ru",
+    "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreifwikpmgcgeubdfr245ch7mbmycrn62vvmmoof2p6bgmy2fipu4ru",
+    "bytes": 35362,
+    "sha256": "b6429ec308c4a04658eb9d11fec0b3028b7daad58c738ba7f8266634543e9c8d",
+    "name": "ipfs-public-cf-2026-12-21.tar.gz",
+    "static_url": "https://solana.solfunmeme.com/ipfs-public-deploy/ipfs-public-cf-2026-12-21.tar.gz",
+    "pages_url": "https://ipfs-public.pages.dev/ipfs-public-cf-2026-12-21.tar.gz"
+  },
+  "guide": {
+    "cid": "bafkreic74lpgcse4ticmh5aydcxsilk32puf3xmxzkzza6233n4gq4nsza",
+    "url": "https://ipfs-public.jmikedupont2.workers.dev/ipfs/bafkreic74lpgcse4ticmh5aydcxsilk32puf3xmxzkzza6233n4gq4nsza",
+    "bytes": 18795,
+    "sha256": "f904beec9c587454827520d0a3271fe86ce0088caa2b2945676ce1591eca62ef",
+    "name": "DEPLOY_IPFS_GATEWAY_CF.md",
+    "static_url": "https://solana.solfunmeme.com/ipfs-public-deploy/DEPLOY_IPFS_GATEWAY_CF.md",
+    "pages_url": "https://ipfs-public.pages.dev/DEPLOY_IPFS_GATEWAY_CF.md"
+  },
+  "static_base": "https://solana.solfunmeme.com/ipfs-public-deploy",
+  "static_published_at": "2026-12-21T19:50:21Z",
+  "pages_base": "https://ipfs-public.pages.dev",
+  "pages_published_at": "2026-12-21T21:26:44Z",
+  "rust_bundle": {
+    "name": "freebuff2-ipfs-public-rs-2026-12-21.tar.gz",
+    "bytes": 100571,
+    "sha256": "d4d56b8a3a89af5bfce2b58142a47390db1cec234c6d8463258843317f6ee2c4",
+    "pages_url": "https://ipfs-public.pages.dev/freebuff2-ipfs-public-rs-2026-12-21.tar.gz"
+  },
+  "wasm_core": {
+    "name": "ipfs-core.wasm",
+    "bytes": 72482,
+    "sha256": "2eebf84b2af4b5e58317152d84b94f44eb1afa3695034fb5b8ffc48ca59bad8f",
+    "pages_url": "https://ipfs-public.pages.dev/ipfs-core.wasm",
+    "exports": [
+      "core_health",
+      "core_witness",
+      "core_derive_room",
+      "core_encode_chat",
+      "core_parse_room_line",
+      "core_parse_invite",
+      "core_alloc",
+      "core_free"
+    ]
+  },
+  "chat_client": {
+    "pages_url": "https://ipfs-public.pages.dev/chat",
+    "relays": [
+      "rust: ipfs-public relay --bind 0.0.0.0:8787",
+      "cloudflare-js: https://<worker>.workers.dev/relay"
+    ]
+  },
+  "rust_targets": [
+    "client (wasm32-unknown-unknown)",
+    "server (native ipfs-public)",
+    "native CLI",
+    "zos FFI plugin (crates/zos-ipfs-public)",
+    "tile server (/tile/ipfs-public + deploy/ipfs-public-tile.mount.json)"
+  ],
+  "cloudflare_github_actions": {
+    "workflow": ".github/workflows/cloudflare.yml",
+    "worker_dir": "cloudflare",
+    "secrets": [
+      "CLOUDFLARE_API_TOKEN",
+      "CLOUDFLARE_ACCOUNT_ID"
+    ],
+    "worker_name_variable": "CLOUDFLARE_WORKER_NAME",
+    "default_worker_name": "ipfs-public",
+    "triggers": [
+      "push to main",
+      "workflow_dispatch"
+    ],
+    "routes": [
+      "/",
+      "/ipfs/<cid>",
+      "/relay/*",
+      "/relay/health",
+      "/chat",
+      "/loader",
+      "/aggregator",
+      "/artifacts.json",
+      "/api/artifacts",
+      "/nix/<file>"
+    ],
+    "deployed_worker": "freebuff2-ipfs-public",
+    "deployed_url": "https://freebuff2-ipfs-public.purple-fire-b881.workers.dev",
+    "deployed_account_id": "2c5da35f915a13c131bead97f3f7bc75",
+    "deployed_workers_subdomain": "purple-fire-b881",
+    "deployed_version_id": "83be463e-14f8-4797-8a30-9b4351d8e2a9",
+    "deployed_deployment_id": "6ee9ffb0-2ad3-429a-8643-6f582a294ce7",
+    "deployed_at": "2026-12-21T21:54:29Z",
+    "deployed_run_id": 50908109625,
+    "previous_deployment": {
+      "url": "https://freebuff2-ipfs-public.jmikedupont2.workers.dev",
+      "account_id": "0ceffbadd0a04623896f5317a1e40d94",
+      "version_id": "9afe436d-3e3e-4c6f-bc21-32657fbea88b",
+      "run_id": 50902339215,
+      "note": "Account 0 workers.dev probes returned Cloudflare edge HTTP 429; existing ipfs-public Worker left untouched."
+    },
+    "secrets_provisioned": [
+      "CLOUDFLARE_API_TOKEN",
+      "CLOUDFLARE_ACCOUNT_ID"
+    ],
+    "deployment_note": "GitHub Actions run 50908109625 succeeded on the kant account, deployed the artifact registry, and seeded all 7 chat rooms. Verified live: root manifest 15 CIDs; /artifacts.json; /aggregator; 6 artifacts (ipfs-public, ipfs-core-wasm, zos-ipfs-public, freebuff2-chat-client, freebuff2-source, freebuff2-git-bundle) match registry bytes and SHA-256; 7 Nix files parse and match IPFS; central + per-artifact rooms contain seeded witness lines; all 15 deployed CIDs added to local kant-ipfs with matching raw CIDv1; /relay/health durable:true mode:mailbox."
+  },
+  "artifact_registry": {
+    "aggregator_url": "https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/aggregator",
+    "artifacts_url": "https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/artifacts.json",
+    "artifacts": 6,
+    "manifest_cids": 15,
+    "central_room": "3f073bc5184191a16579f302e999e1a6934f09f534e2954307bb288a05b9dcc8",
+    "central_chat_url": "https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/chat?room=3f073bc5184191a16579f302e999e1a6934f09f534e2954307bb288a05b9dcc8",
+    "flake_ipfs_url": "https://freebuff2-ipfs-public.purple-fire-b881.workers.dev/ipfs/bafkreiak55iwpmqikzp4gyf5wjybnlil4kygwbjxe55ud3dirwywhayq24"
+  }
+}
